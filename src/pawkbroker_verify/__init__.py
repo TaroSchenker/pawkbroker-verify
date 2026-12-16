@@ -1,0 +1,77 @@
+"""Offline US jewelry stamp, bag date-code, watch serial, and statutory silver coin melt toolkit."""
+
+from .coins import (
+    DISCLAIMER,
+    GRAIN_TO_GRAMS,
+    KITCHEN_OZ_TO_GRAMS,
+    PAWN_LTV_HIGH,
+    PAWN_LTV_LOW,
+    PENNYWEIGHT_TO_GRAMS,
+    POUND_TO_GRAMS,
+    PURITY_MULTIPLIERS,
+    SCRAP_DISCOUNT_HIGH,
+    SCRAP_DISCOUNT_LOW,
+    SILVER_COINS,
+    TROY_OZ_TO_GRAMS,
+    coin_melt_quote,
+    coins_melt_quote,
+    estimate_pawn_ltv,
+    from_grams,
+    list_silver_coins,
+    metal_melt_quote,
+    to_grams,
+)
+from .stamps import decode_stamp, filled_gold_quote, karat_purity, parse_stamp
+from .bags import (
+    decode_bag_code,
+    decode_chanel,
+    decode_coach,
+    decode_gucci,
+    decode_hermes,
+    decode_louis_vuitton,
+)
+from .watches import (
+    decode_omega,
+    decode_rolex,
+    decode_seiko,
+    decode_watch_serial,
+)
+
+__version__ = "1.0.0"
+
+__all__ = [
+    "__version__",
+    "DISCLAIMER",
+    "TROY_OZ_TO_GRAMS",
+    "PENNYWEIGHT_TO_GRAMS",
+    "KITCHEN_OZ_TO_GRAMS",
+    "POUND_TO_GRAMS",
+    "GRAIN_TO_GRAMS",
+    "PURITY_MULTIPLIERS",
+    "SCRAP_DISCOUNT_LOW",
+    "SCRAP_DISCOUNT_HIGH",
+    "PAWN_LTV_LOW",
+    "PAWN_LTV_HIGH",
+    "SILVER_COINS",
+    "to_grams",
+    "from_grams",
+    "estimate_pawn_ltv",
+    "metal_melt_quote",
+    "coin_melt_quote",
+    "coins_melt_quote",
+    "list_silver_coins",
+    "parse_stamp",
+    "decode_stamp",
+    "karat_purity",
+    "filled_gold_quote",
+    "decode_louis_vuitton",
+    "decode_chanel",
+    "decode_hermes",
+    "decode_gucci",
+    "decode_coach",
+    "decode_bag_code",
+    "decode_rolex",
+    "decode_omega",
+    "decode_seiko",
+    "decode_watch_serial",
+]

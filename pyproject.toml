@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pawkbroker-verify"
+version = "1.0.0"
+description = "Zero-dependency offline FTC jewelry stamp decoder, luxury bag date-code & vintage watch serial reference, and US statutory silver coin melt & caller-spot pawn LTV estimator."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+  { name = "Taro Schenker", email = "contact@pawkbroker.com" }
+]
+keywords = [
+  "jewelry",
+  "hallmark",
+  "ftc",
+  "silver-coins",
+  "melt-value",
+  "watch-serial",
+  "date-code",
+  "pawn",
+  "precious-metals",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://pawkbroker.com/"
+Documentation = "https://pawkbroker.com/tools/jewelry-stamp-decoder"
+"Bag Code Lookup" = "https://pawkbroker.com/tools/designer-bag-serial-number-lookup"
+"Watch Serial Lookup" = "https://pawkbroker.com/tools/watch-serial-number-lookup"
+"Silver Coin Melt" = "https://pawkbroker.com/silver-coin-melt-value"
+Repository = "https://github.com/TaroSchenker/pawkbroker-verify"
+Issues = "https://github.com/TaroSchenker/pawkbroker-verify/issues"
+
+[project.scripts]
+pawkbroker-verify = "pawkbroker_verify.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
